@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Automation SaaS Platform</title>
+  
+  <!-- Load React and ReactDOM Core -->
+  <script src="https://unpkg.com/react@18/umd/react.development.js" crossorigin></script>
+  <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js" crossorigin></script>
+  
+  <!-- Load Babel to compile JSX inside the browser -->
+  <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+  
+  <!-- Load Tailwind CSS for styling -->
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+
+  <!-- The DOM element where our React app will live -->
+  <div id="root"></div>
+
+  <!-- Note: script type="text/babel" tells Babel to compile this block -->
+  <script type="text/babel">
+    function AISaaSPlatform() {
+      const features = [
+        {
+          title: 'Workflow Automation',
+          desc: 'Drag & drop workflow builder with triggers, actions, AI nodes, APIs, webhooks, delays, and conditions.'
+        },
+        {
+          title: 'AI Agent System',
+          desc: 'Create customer support AI, sales AI, voice AI, coding AI, and lead generation AI agents.'
+        },
+        {
+          title: 'CRM Module',
+          desc: 'Manage leads, contacts, sales pipelines, notes, tasks, reminders, and collaboration.'
+        },
+        {
+          title: 'WhatsApp Automation',
+          desc: 'Bulk messaging, chatbots, CRM sync, lead collection, auto replies, and broadcasts.'
+        },
+        {
+          title: 'Email Automation',
+          desc: 'Cold emails, follow-ups, AI email writer, campaigns, tracking, and email sequences.'
+        },
+        {
+          title: 'Website Automation',
+          desc: 'Browser automation, scraping, screenshots, auto login, CAPTCHA detection, and form filling.'
+        },
+        {
+          title: 'AI Website Builder',
+          desc: 'Generate websites, UI, content, and deploy sites instantly using AI prompts.'
+        },
+        {
+          title: 'API Marketplace',
+          desc: 'Webhook manager, API analytics, third-party integrations, and API key management.'
+        },
+        {
+          title: 'Subscription System',
+          desc: 'Free, Pro, Enterprise plans with Stripe and Razorpay billing integration.'
+        },
+        {
+          title: 'Admin Dashboard',
+          desc: 'Analytics, server monitoring, user management, revenue insights, and support tickets.'
+        },
+        {
+          title: 'Notification System',
+          desc: 'Push notifications, SMS, email notifications, and WhatsApp alerts.'
+        },
+        {
+          title: 'AI File Processing',
+          desc: 'OCR support, PDF reading, image uploads, AI document analysis, and cloud storage.'
+        }
+      ];
+
+      return (
+        <div className="min-h-screen bg-black text-white font-sans">
+          <header className="border-b border-zinc-800 px-6 py-4 flex items-center justify-between">
+            <h1 className="text-2xl font-bold">AI Automation SaaS</h1>
+
+            <button className="bg-white text-black px-5 py-2 rounded-xl font-medium hover:bg-zinc-200 transition">
+              Get Started
+            </button>
+          </header>
+
+          <section className="px-6 py-20 text-center max-w-6xl mx-auto">
+            <h2 className="text-4xl md:text-6xl font-bold leading-tight">
+              Build AI Automations
+              <br />
+              Without Coding
+            </h2>
+
+            <p className="text-zinc-400 mt-6 text-lg max-w-2xl mx-auto">
+              Create workflows, AI agents, CRM automations, WhatsApp bots,
+              email sequences, and browser automations in one powerful platform.
+            </p>
+
+            <div className="flex gap-4 justify-center mt-10">
+              <button className="bg-white text-black px-6 py-3 rounded-2xl font-semibold hover:bg-zinc-200 transition">
+                Start Free
+              </button>
+
+              <button className="border border-zinc-700 px-6 py-3 rounded-2xl hover:bg-zinc-900 transition">
+                Live Demo
+              </button>
+            </div>
+          </section>
+
+          <section className="px-6 pb-20 max-w-7xl mx-auto">
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+              {features.map((feature) => (
+                <div
+                  key={feature.title}
+                  className="bg-zinc-900 border border-zinc-800 rounded-3xl p-6 hover:border-zinc-600 transition"
+                >
+                  <div className="w-12 h-12 rounded-2xl bg-white/10 mb-4" />
+
+                  <h3 className="text-xl font-semibold">{feature.title}</h3>
+
+                  <p className="text-zinc-400 mt-3 text-sm leading-6">
+                    {feature.desc}
+                  </p>
+                </div>
+              ))}
+            </div>
+          </section>
+
+          <section className="max-w-7xl mx-auto px-6 pb-20">
+            <div className="bg-zinc-900 border border-zinc-800 rounded-3xl p-10">
+              <div className="flex flex-col lg:flex-row justify-between gap-10">
+                <div>
+                  <h2 className="text-4xl font-bold">
+                    Automation Dashboard
+                  </h2>
+
+                  <p className="text-zinc-400 mt-4 max-w-xl">
+                    Monitor workflows, AI token usage, API requests, CRM analytics,
+                    revenue insights, and automation status in real-time.
+                  </p>
+                </div>
+
+                <div className="grid grid-cols-2 gap-4 min-w-[320px]">
+                  <div className="bg-black rounded-2xl p-5 border border-zinc-800">
+                    <p className="text-zinc-400 text-sm">Active Workflows</p>
+                    <h3 className="text-3xl font-bold mt-2">128</h3>
+                  </div>
+
+                  <div className="bg-black rounded-2xl p-5 border border-zinc-800">
+                    <p className="text-zinc-400 text-sm">AI Tokens</p>
+                    <h3 className="text-3xl font-bold mt-2">2.5M</h3>
+                  </div>
+
+                  <div className="bg-black rounded-2xl p-5 border border-zinc-800">
+                    <p className="text-zinc-400 text-sm">Revenue</p>
+                    <h3 className="text-3xl font-bold mt-2">$12K</h3>
+                  </div>
+
+                  <div className="bg-black rounded-2xl p-5 border border-zinc-800">
+                    <p className="text-zinc-400 text-sm">API Calls</p>
+                    <h3 className="text-3xl font-bold mt-2">85K</h3>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section className="max-w-7xl mx-auto px-6 pb-20">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+              <div className="bg-zinc-900 border border-zinc-800 rounded-3xl p-8">
+                <h2 className="text-3xl font-bold mb-6">Tech Stack</h2>
+
+                <div className="space-y-4 text-zinc-300">
+                  <p><strong>Frontend:</strong> Next.js, React, Tailwind CSS, TypeScript</p>
+                  <p><strong>Backend:</strong> Node.js, Express.js, Python Microservices</p>
+                  <p><strong>Database:</strong> PostgreSQL, Redis, MongoDB</p>
+                  <p><strong>AI:</strong> OpenAI, Claude, Gemini, LangChain</p>
+                  <p><strong>Deployment:</strong> Docker, AWS, Vercel, Cloudflare</p>
+                </div>
+              </div>
+
+              <div className="bg-zinc-900 border border-zinc-800 rounded-3xl p-8">
+                <h2 className="text-3xl font-bold mb-6">Platform Features</h2>
+
+                <ul className="space-y-3 text-zinc-300">
+                  <li>• Google Login + JWT Authentication</li>
+                  <li>• Dark/Light SaaS Dashboard</li>
+                  <li>• Drag & Drop Builder</li>
+                  <li>• CRM + Team Collaboration</li>
+                  <li>• AI Prompt System</li>
+                  <li>• Webhooks + API Integrations</li>
+                  <li>• Analytics Dashboard</li>
+                  <li>• OCR + AI File Reading</li>
+                  <li>• Mobile Responsive UI</li>
+                  <li>• Docker + CI/CD Support</li>
+                </ul>
+              </div>
+            </div>
+          </section>
+
+          <section className="max-w-7xl mx-auto px-6 pb-24">
+            <div className="bg-white text-black rounded-3xl p-10 text-center">
+              <h2 className="text-3xl md:text-5xl font-bold">
+                Build AI Automations Faster
+              </h2>
+
+              <p className="mt-5 text-lg max-w-2xl mx-auto text-zinc-700">
+                One platform for AI agents, workflows, CRM, WhatsApp automation,
+                browser automation, and enterprise SaaS operations.
+              </p>
+
+              <div className="flex justify-center gap-4 mt-8">
+                <button className="bg-black text-white px-6 py-3 rounded-2xl font-semibold hover:bg-zinc-800 transition">
+                  Start Building
+                </button>
+
+                <button className="border border-black px-6 py-3 rounded-2xl hover:bg-zinc-100 transition">
+                  Book Demo
+                </button>
+              </div>
+            </div>
+          </section>
+
+          <footer className="border-t border-zinc-800 px-6 py-8 text-center text-zinc-500">
+            © 2026 AI Automation SaaS Platform
+          </footer>
+        </div>
+      );
+    }
+
+    // Mount the component to our HTML root element
+    const root = ReactDOM.createRoot(document.getElementById('root'));
+    root.render(<AISaaSPlatform />);
+  </script>
+</body>
+</html>
